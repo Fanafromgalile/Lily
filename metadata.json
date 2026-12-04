@@ -1,0 +1,12 @@
+{
+  "name": "Lily — Android Voice & Vision AI",
+  "description": "Smart, natural voice and vision companion for Android powered by Gemini 3.8 Live API, Google Search grounding, and on-device intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "clipboard-write"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
